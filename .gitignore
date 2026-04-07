@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+install/
+log/
+
+# Audio / video build artifacts (not source code)
+voiceover.wav
+final_audio.mp3
+_seg_*.mp3
+_silent.wav
+
+# OS
+.DS_Store
+*.swp
